@@ -1,7 +1,7 @@
 {
   "schema_version": "hydro_est_1_status_v1",
   "system": "HYDRO-EST-1",
-  "updated_utc": "2026-12-20T13:12:43+00:00",
+  "updated_utc": "2026-12-20T13:28:20+00:00",
   "experimental_research_only": true,
   "disclaimer": "Experimental research telemetry derived from public USGS NWIS and NOAA NWPS feeds. Never rely on this feed for life-safety decisions; always follow official NWS alerts at water.noaa.gov.",
   "monitored_basins_count": 12,
