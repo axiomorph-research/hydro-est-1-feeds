@@ -1,0 +1,35 @@
+{
+  "schema_version": "hydro_est_1_hindcast_v1",
+  "system": "HYDRO-EST-1",
+  "disclaimer": "Experimental research hindcast computed strictly causally on public USGS NWIS 15-minute stage archives and NOAA NWPS official flood stage thresholds. Not an official flood warning.",
+  "cases": [
+    {
+      "usgs_id": "03451500",
+      "nwps_lid": "AVLN7",
+      "case_name": "French Broad @ Asheville NC (Helene Sep 2024)",
+      "minor_flood_stage_ft": 9.5,
+      "observed_peak_stage_ft": 24.67,
+      "did_exceed_minor_flood": true,
+      "alert_issued": true,
+      "stage_at_first_alert_ft": 7.89,
+      "lead_hours_before_minor_flood": 5.25,
+      "false_alarms_in_window": 0,
+      "quiet_control_days": 32.0,
+      "quiet_control_false_alarms": 0
+    },
+    {
+      "usgs_id": "01646500",
+      "nwps_lid": "BRKM2",
+      "case_name": "Potomac @ Little Falls MD (Jan 2024)",
+      "minor_flood_stage_ft": 10.0,
+      "observed_peak_stage_ft": 8.24,
+      "did_exceed_minor_flood": false,
+      "alert_issued": false,
+      "stage_at_first_alert_ft": null,
+      "lead_hours_before_minor_flood": null,
+      "false_alarms_in_window": 0,
+      "quiet_control_days": 32.0,
+      "quiet_control_false_alarms": 0
+    }
+  ]
+}
