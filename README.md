@@ -8,7 +8,7 @@
 > **Safety & Research Disclaimer:** `HYDRO-EST-1` is an experimental scientific research feed publishing strictly black-box operational status outputs alongside public USGS NWIS stage readings and NOAA NWPS flood thresholds (no proprietary models, thresholds, or source code). It is **not** an official emergency warning service and must never be used for life-safety decisions. Always consult official National Weather Service flood advisories and warnings at [water.noaa.gov](https://water.noaa.gov).
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2026-12-21T00:49:59+00:00`
+- **Last Updated (UTC):** `2026-12-21T01:05:59+00:00`
 - **Monitored Basins:** `12`
 - **Active Pre-Flood / Flood Alerts:** `0` (`Watch: 0`)
 
@@ -19,7 +19,7 @@
 | Congaree @ Columbia, SC | Southeast | `02169500` | `COLS1` | 6.49 | 19.0 | 5.70 | `NORMAL` |
 | Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 10.35 | 20.0 | 10.30 | `NORMAL` |
 | Guadalupe @ Spring Branch, TX | TX Hill Country | `08167500` | `SRGT2` | 2.59 | 30.0 | 2.60 | `NORMAL` |
-| Kentucky @ Frankfort, KY | Ohio Valley | `03287500` | `FFTK2` | 8.08 | 31.0 | 7.90 | `NORMAL` |
+| Kentucky @ Frankfort, KY | Ohio Valley | `03287500` | `FFTK2` | 8.07 | 31.0 | 7.90 | `NORMAL` |
 | Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 4.56 | 30.0 | 4.80 | `NORMAL` |
 | Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 4.25 | 10.0 | 4.20 | `NORMAL` |
 | Red River @ Fargo, ND | Northern Plains | `05054000` | `FGON8` | 14.33 | 18.0 | n/a | `NORMAL` |
