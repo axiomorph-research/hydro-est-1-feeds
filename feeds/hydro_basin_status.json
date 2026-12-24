@@ -1,7 +1,7 @@
 {
   "schema_version": "hydro_est_1_status_v1",
   "system": "HYDRO-EST-1",
-  "updated_utc": "2026-12-24T04:46:45+00:00",
+  "updated_utc": "2026-12-24T05:02:23+00:00",
   "experimental_research_only": true,
   "disclaimer": "Experimental research telemetry derived from public USGS NWIS and NOAA NWPS feeds. Never rely on this feed for life-safety decisions; always follow official NWS alerts at water.noaa.gov.",
   "monitored_basins_count": 12,
@@ -42,7 +42,7 @@
       "region": "Northeast",
       "usgs_id": "01463500",
       "nwps_lid": "TREN4",
-      "latest_obs_utc": "2026-12-24T03:15:00+00:00",
+      "latest_obs_utc": "2026-12-24T04:15:00+00:00",
       "stage_ft": 10.02,
       "flow_cfs": 12200.0,
       "minor_flood_ft": 20.0,
