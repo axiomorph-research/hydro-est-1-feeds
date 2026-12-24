@@ -8,7 +8,7 @@
 > **Safety & Research Disclaimer:** `HYDRO-EST-1` is an experimental scientific research feed publishing strictly black-box operational status outputs alongside public USGS NWIS stage readings and NOAA NWPS flood thresholds (no proprietary models, thresholds, or source code). It is **not** an official emergency warning service and must never be used for life-safety decisions. Always consult official National Weather Service flood advisories and warnings at [water.noaa.gov](https://water.noaa.gov).
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2026-12-24T04:30:17+00:00`
+- **Last Updated (UTC):** `2026-12-24T04:46:45+00:00`
 - **Monitored Basins:** `12`
 - **Active Pre-Flood / Flood Alerts:** `0` (`Watch: 1`)
 
@@ -20,13 +20,13 @@
 | Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 10.02 | 20.0 | 13.10 | `NORMAL` |
 | Guadalupe @ Spring Branch, TX | TX Hill Country | `08167500` | `SRGT2` | 2.57 | 30.0 | 2.60 | `NORMAL` |
 | Kentucky @ Frankfort, KY | Ohio Valley | `03287500` | `FFTK2` | 7.91 | 31.0 | 8.50 | `NORMAL` |
-| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 2.86 | 30.0 | 2.90 | `NORMAL` |
+| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 2.88 | 30.0 | 2.90 | `NORMAL` |
 | Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 3.84 | 10.0 | 4.30 | `NORMAL` |
 | Red River @ Fargo, ND | Northern Plains | `05054000` | `FGON8` | 14.31 | 18.0 | n/a | `NORMAL` |
 | Russian River @ Guerneville, CA | California | `11467000` | `RIOC1` | 2.36 | 32.0 | 2.41 | `NORMAL` |
-| Skagit @ Mount Vernon, WA | Pacific NW | `12200500` | `MVEW1` | 13.60 | 28.0 | 14.61 | `NORMAL` |
-| South Platte @ Englewood, CO | Front Range | `06711565` | n/a | 1.24 | 8.0 | n/a | `NORMAL` |
-| Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 9.93 | 32.0 | n/a | `NORMAL` |
+| Skagit @ Mount Vernon, WA | Pacific NW | `12200500` | `MVEW1` | 13.59 | 28.0 | 14.61 | `NORMAL` |
+| South Platte @ Englewood, CO | Front Range | `06711565` | n/a | 1.23 | 8.0 | n/a | `NORMAL` |
+| Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 9.84 | 32.0 | n/a | `NORMAL` |
 
 ## Machine-Readable Feed Artifacts (`feeds/`)
 
