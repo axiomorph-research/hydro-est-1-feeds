@@ -8,7 +8,7 @@
 > **Safety & Research Disclaimer:** `HYDRO-EST-1` is an experimental scientific research feed publishing strictly black-box operational status outputs alongside public USGS NWIS stage readings and NOAA NWPS flood thresholds (no proprietary models, thresholds, or source code). It is **not** an official emergency warning service and must never be used for life-safety decisions. Always consult official National Weather Service flood advisories and warnings at [water.noaa.gov](https://water.noaa.gov).
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2026-12-26T14:12:17+00:00`
+- **Last Updated (UTC):** `2026-12-26T14:27:52+00:00`
 - **Monitored Basins:** `12`
 - **Active Pre-Flood / Flood Alerts:** `0` (`Watch: 0`)
 
@@ -16,11 +16,11 @@
 | Basin | Region | USGS ID | NWPS LID | Stage (ft) | Minor Flood (ft) | 24h RFC Peak (ft) | Status |
 |---|---|---|---|---:|---:|---:|---|
 | French Broad @ Asheville, NC | Appalachia | `03451500` | `AVLN7` | 4.32 | 9.5 | 4.20 | `NORMAL` |
-| Congaree @ Columbia, SC | Southeast | `02169500` | `COLS1` | 12.78 | 19.0 | 11.70 | `NORMAL` |
+| Congaree @ Columbia, SC | Southeast | `02169500` | `COLS1` | 12.37 | 19.0 | 11.70 | `NORMAL` |
 | Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 14.39 | 20.0 | 16.00 | `NORMAL` |
 | Guadalupe @ Spring Branch, TX | TX Hill Country | `08167500` | `SRGT2` | 2.55 | 30.0 | 2.60 | `NORMAL` |
 | Kentucky @ Frankfort, KY | Ohio Valley | `03287500` | `FFTK2` | 8.80 | 31.0 | 8.70 | `NORMAL` |
-| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 2.73 | 30.0 | 3.70 | `NORMAL` |
+| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 2.74 | 30.0 | 3.70 | `NORMAL` |
 | Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 7.84 | 10.0 | 8.20 | `NORMAL` |
 | Red River @ Fargo, ND | Northern Plains | `05054000` | `FGON8` | 14.07 | 18.0 | n/a | `NORMAL` |
 | Russian River @ Guerneville, CA | California | `11467000` | `RIOC1` | 6.39 | 32.0 | 17.62 | `NORMAL` |
