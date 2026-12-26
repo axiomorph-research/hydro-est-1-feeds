@@ -8,7 +8,7 @@
 > **Safety & Research Disclaimer:** `HYDRO-EST-1` is an experimental scientific research feed publishing strictly black-box operational status outputs alongside public USGS NWIS stage readings and NOAA NWPS flood thresholds (no proprietary models, thresholds, or source code). It is **not** an official emergency warning service and must never be used for life-safety decisions. Always consult official National Weather Service flood advisories and warnings at [water.noaa.gov](https://water.noaa.gov).
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2026-12-26T06:07:17+00:00`
+- **Last Updated (UTC):** `2026-12-26T06:22:54+00:00`
 - **Monitored Basins:** `12`
 - **Active Pre-Flood / Flood Alerts:** `0` (`Watch: 0`)
 
@@ -18,15 +18,15 @@
 | French Broad @ Asheville, NC | Appalachia | `03451500` | `AVLN7` | 4.55 | 9.5 | 3.90 | `NORMAL` |
 | Congaree @ Columbia, SC | Southeast | `02169500` | `COLS1` | 12.28 | 19.0 | 12.40 | `NORMAL` |
 | Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 13.64 | 20.0 | 16.00 | `NORMAL` |
-| Guadalupe @ Spring Branch, TX | TX Hill Country | `08167500` | `SRGT2` | 2.57 | 30.0 | 2.50 | `NORMAL` |
+| Guadalupe @ Spring Branch, TX | TX Hill Country | `08167500` | `SRGT2` | 2.56 | 30.0 | 2.50 | `NORMAL` |
 | Kentucky @ Frankfort, KY | Ohio Valley | `03287500` | `FFTK2` | 8.89 | 31.0 | 8.80 | `NORMAL` |
-| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 2.62 | 30.0 | 3.50 | `NORMAL` |
-| Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 7.44 | 10.0 | 8.20 | `NORMAL` |
+| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 2.64 | 30.0 | 3.50 | `NORMAL` |
+| Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 7.43 | 10.0 | 8.20 | `NORMAL` |
 | Red River @ Fargo, ND | Northern Plains | `05054000` | `FGON8` | 14.12 | 18.0 | n/a | `NORMAL` |
-| Russian River @ Guerneville, CA | California | `11467000` | `RIOC1` | 5.13 | 32.0 | 15.68 | `NORMAL` |
+| Russian River @ Guerneville, CA | California | `11467000` | `RIOC1` | 5.25 | 32.0 | 15.68 | `NORMAL` |
 | Skagit @ Mount Vernon, WA | Pacific NW | `12200500` | `MVEW1` | 15.18 | 28.0 | 14.82 | `NORMAL` |
 | South Platte @ Englewood, CO | Front Range | `06711565` | n/a | 1.22 | 8.0 | n/a | `NORMAL` |
-| Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 8.25 | 32.0 | n/a | `NORMAL` |
+| Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 8.27 | 32.0 | n/a | `NORMAL` |
 
 ## Machine-Readable Feed Artifacts (`feeds/`)
 
