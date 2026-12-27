@@ -8,22 +8,22 @@
 > **Safety & Research Disclaimer:** `HYDRO-EST-1` is an experimental scientific research feed publishing strictly black-box operational status outputs alongside public USGS NWIS stage readings and NOAA NWPS flood thresholds (no proprietary models, thresholds, or source code). It is **not** an official emergency warning service and must never be used for life-safety decisions. Always consult official National Weather Service flood advisories and warnings at [water.noaa.gov](https://water.noaa.gov).
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2026-12-27T21:47:25+00:00`
+- **Last Updated (UTC):** `2026-12-27T22:03:07+00:00`
 - **Monitored Basins:** `12`
 - **Active Pre-Flood / Flood Alerts:** `0` (`Watch: 0`)
 
 ## Monitored Basins Snapshot
 | Basin | Region | USGS ID | NWPS LID | Stage (ft) | Minor Flood (ft) | 24h RFC Peak (ft) | Status |
 |---|---|---|---|---:|---:|---:|---|
-| French Broad @ Asheville, NC | Appalachia | `03451500` | `AVLN7` | 3.07 | 9.5 | 3.30 | `NORMAL` |
+| French Broad @ Asheville, NC | Appalachia | `03451500` | `AVLN7` | 3.06 | 9.5 | 3.30 | `NORMAL` |
 | Congaree @ Columbia, SC | Southeast | `02169500` | `COLS1` | 7.36 | 19.0 | 7.10 | `NORMAL` |
 | Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 13.90 | 20.0 | 13.70 | `NORMAL` |
 | Guadalupe @ Spring Branch, TX | TX Hill Country | `08167500` | `SRGT2` | 2.56 | 30.0 | 2.50 | `NORMAL` |
 | Kentucky @ Frankfort, KY | Ohio Valley | `03287500` | `FFTK2` | 8.08 | 31.0 | 8.00 | `NORMAL` |
 | Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 4.71 | 30.0 | 5.60 | `NORMAL` |
-| Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 6.65 | 10.0 | 6.50 | `NORMAL` |
+| Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 6.60 | 10.0 | 6.50 | `NORMAL` |
 | Red River @ Fargo, ND | Northern Plains | `05054000` | `FGON8` | 14.00 | 18.0 | n/a | `NORMAL` |
-| Russian River @ Guerneville, CA | California | `11467000` | `RIOC1` | 19.32 | 32.0 | 17.95 | `NORMAL` |
+| Russian River @ Guerneville, CA | California | `11467000` | `RIOC1` | 19.32 | 32.0 | 17.65 | `NORMAL` |
 | Skagit @ Mount Vernon, WA | Pacific NW | `12200500` | `MVEW1` | 14.46 | 28.0 | 14.40 | `NORMAL` |
 | South Platte @ Englewood, CO | Front Range | `06711565` | n/a | 1.22 | 8.0 | n/a | `NORMAL` |
 | Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 8.09 | 32.0 | n/a | `NORMAL` |
