@@ -8,7 +8,7 @@
 > **Safety & Research Disclaimer:** `HYDRO-EST-1` is an experimental scientific research feed publishing strictly black-box operational status outputs alongside public USGS NWIS stage readings and NOAA NWPS flood thresholds (no proprietary models, thresholds, or source code). It is **not** an official emergency warning service and must never be used for life-safety decisions. Always consult official National Weather Service flood advisories and warnings at [water.noaa.gov](https://water.noaa.gov).
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2026-12-29T01:10:20+00:00`
+- **Last Updated (UTC):** `2026-12-29T01:25:56+00:00`
 - **Monitored Basins:** `12`
 - **Active Pre-Flood / Flood Alerts:** `0` (`Watch: 0`)
 
@@ -17,16 +17,16 @@
 |---|---|---|---|---:|---:|---:|---|
 | French Broad @ Asheville, NC | Appalachia | `03451500` | `AVLN7` | 2.91 | 9.5 | 2.80 | `NORMAL` |
 | Congaree @ Columbia, SC | Southeast | `02169500` | `COLS1` | 7.31 | 19.0 | 9.60 | `NORMAL` |
-| Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 13.84 | 20.0 | 14.90 | `NORMAL` |
+| Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 13.84 | 20.0 | 15.30 | `NORMAL` |
 | Guadalupe @ Spring Branch, TX | TX Hill Country | `08167500` | `SRGT2` | 2.55 | 30.0 | 2.50 | `NORMAL` |
 | Kentucky @ Frankfort, KY | Ohio Valley | `03287500` | `FFTK2` | 8.10 | 31.0 | 8.20 | `NORMAL` |
-| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 6.61 | 30.0 | 6.40 | `NORMAL` |
+| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 6.68 | 30.0 | 6.40 | `NORMAL` |
 | Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 6.81 | 10.0 | 7.90 | `NORMAL` |
 | Red River @ Fargo, ND | Northern Plains | `05054000` | `FGON8` | 14.09 | 18.0 | n/a | `NORMAL` |
 | Russian River @ Guerneville, CA | California | `11467000` | `RIOC1` | 12.92 | 32.0 | 16.55 | `NORMAL` |
 | Skagit @ Mount Vernon, WA | Pacific NW | `12200500` | `MVEW1` | 14.13 | 28.0 | 14.27 | `NORMAL` |
 | South Platte @ Englewood, CO | Front Range | `06711565` | n/a | 1.21 | 8.0 | n/a | `NORMAL` |
-| Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 8.17 | 32.0 | n/a | `NORMAL` |
+| Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 8.18 | 32.0 | n/a | `NORMAL` |
 
 ## Machine-Readable Feed Artifacts (`feeds/`)
 
