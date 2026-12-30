@@ -8,7 +8,7 @@
 > **Safety & Research Disclaimer:** `HYDRO-EST-1` is an experimental scientific research feed publishing strictly black-box operational status outputs alongside public USGS NWIS stage readings and NOAA NWPS flood thresholds (no proprietary models, thresholds, or source code). It is **not** an official emergency warning service and must never be used for life-safety decisions. Always consult official National Weather Service flood advisories and warnings at [water.noaa.gov](https://water.noaa.gov).
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2026-12-30T20:52:44+00:00`
+- **Last Updated (UTC):** `2026-12-30T21:08:14+00:00`
 - **Monitored Basins:** `12`
 - **Active Pre-Flood / Flood Alerts:** `0` (`Watch: 0`)
 
@@ -20,13 +20,13 @@
 | Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 14.45 | 20.0 | 14.30 | `NORMAL` |
 | Guadalupe @ Spring Branch, TX | TX Hill Country | `08167500` | `SRGT2` | 2.54 | 30.0 | 2.50 | `NORMAL` |
 | Kentucky @ Frankfort, KY | Ohio Valley | `03287500` | `FFTK2` | 7.74 | 31.0 | 7.80 | `NORMAL` |
-| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 4.59 | 30.0 | 4.10 | `NORMAL` |
+| Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 4.55 | 30.0 | 4.10 | `NORMAL` |
 | Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 7.07 | 10.0 | 6.90 | `NORMAL` |
 | Red River @ Fargo, ND | Northern Plains | `05054000` | `FGON8` | 14.21 | 18.0 | n/a | `NORMAL` |
 | Russian River @ Guerneville, CA | California | `11467000` | `RIOC1` | 27.35 | 32.0 | 28.45 | `NORMAL` |
 | Skagit @ Mount Vernon, WA | Pacific NW | `12200500` | `MVEW1` | 13.60 | 28.0 | 13.12 | `NORMAL` |
-| South Platte @ Englewood, CO | Front Range | `06711565` | n/a | 1.24 | 8.0 | n/a | `NORMAL` |
-| Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 8.11 | 32.0 | n/a | `NORMAL` |
+| South Platte @ Englewood, CO | Front Range | `06711565` | n/a | 1.23 | 8.0 | n/a | `NORMAL` |
+| Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 8.14 | 32.0 | n/a | `NORMAL` |
 
 ## Machine-Readable Feed Artifacts (`feeds/`)
 
