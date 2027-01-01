@@ -8,7 +8,7 @@
 > **Safety & Research Disclaimer:** `HYDRO-EST-1` is an experimental scientific research feed publishing strictly black-box operational status outputs alongside public USGS NWIS stage readings and NOAA NWPS flood thresholds (no proprietary models, thresholds, or source code). It is **not** an official emergency warning service and must never be used for life-safety decisions. Always consult official National Weather Service flood advisories and warnings at [water.noaa.gov](https://water.noaa.gov).
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2027-01-01T18:25:30+00:00`
+- **Last Updated (UTC):** `2027-01-01T18:41:07+00:00`
 - **Monitored Basins:** `12`
 - **Active Pre-Flood / Flood Alerts:** `0` (`Watch: 0`)
 
@@ -24,7 +24,7 @@
 | Potomac @ Little Falls, MD/DC | Mid-Atlantic | `01646500` | `BRKM2` | 5.77 | 10.0 | 5.60 | `NORMAL` |
 | Red River @ Fargo, ND | Northern Plains | `05054000` | `FGON8` | 14.20 | 18.0 | n/a | `NORMAL` |
 | Russian River @ Guerneville, CA | California | `11467000` | `RIOC1` | 23.64 | 32.0 | 22.94 | `NORMAL` |
-| Skagit @ Mount Vernon, WA | Pacific NW | `12200500` | `MVEW1` | 12.68 | 28.0 | 12.50 | `NORMAL` |
+| Skagit @ Mount Vernon, WA | Pacific NW | `12200500` | `MVEW1` | 12.66 | 28.0 | 12.50 | `NORMAL` |
 | South Platte @ Englewood, CO | Front Range | `06711565` | n/a | 1.22 | 8.0 | n/a | `NORMAL` |
 | Whiteoak Bayou @ Houston, TX | Gulf Urban | `08074500` | `HGTT2` | 8.11 | 32.0 | n/a | `NORMAL` |
 
