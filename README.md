@@ -8,7 +8,7 @@
 > **Safety & Research Disclaimer:** `HYDRO-EST-1` is an experimental scientific research feed publishing strictly black-box operational status outputs alongside public USGS NWIS stage readings and NOAA NWPS flood thresholds (no proprietary models, thresholds, or source code). It is **not** an official emergency warning service and must never be used for life-safety decisions. Always consult official National Weather Service flood advisories and warnings at [water.noaa.gov](https://water.noaa.gov).
 
 ## Live Feed Summary
-- **Last Updated (UTC):** `2027-01-02T09:33:39+00:00`
+- **Last Updated (UTC):** `2027-01-02T09:49:15+00:00`
 - **Monitored Basins:** `12`
 - **Active Pre-Flood / Flood Alerts:** `0` (`Watch: 0`)
 
@@ -17,7 +17,7 @@
 |---|---|---|---|---:|---:|---:|---|
 | French Broad @ Asheville, NC | Appalachia | `03451500` | `AVLN7` | 2.18 | 9.5 | 2.20 | `NORMAL` |
 | Congaree @ Columbia, SC | Southeast | `02169500` | `COLS1` | 4.46 | 19.0 | 6.20 | `NORMAL` |
-| Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 12.04 | 20.0 | 11.80 | `NORMAL` |
+| Delaware @ Trenton, NJ | Northeast | `01463500` | `TREN4` | 11.99 | 20.0 | 11.80 | `NORMAL` |
 | Guadalupe @ Spring Branch, TX | TX Hill Country | `08167500` | `SRGT2` | 2.55 | 30.0 | 2.50 | `NORMAL` |
 | Kentucky @ Frankfort, KY | Ohio Valley | `03287500` | `FFTK2` | 7.70 | 31.0 | 7.70 | `NORMAL` |
 | Mississippi @ St. Louis, MO | Midwest | `07010000` | `EADM7` | 2.82 | 30.0 | 3.10 | `NORMAL` |
